@@ -1,13 +1,24 @@
+<<<<<<< HEAD
 # API Services Dashboard
 
 A responsive web application that displays real-time Calgary weather and provides
 live currency conversion — built as a portfolio project using vanilla JavaScript
 and two free external APIs.
+=======
+# assignment2-api-dashboard
+# API Services Dashboard
+
+A responsive web application that delivers real-time weather data and live currency conversion using external APIs.
+Developed with vanilla JavaScript, HTML, and CSS, featuring data persistence and rate limiting for improved performance 
+and user experience.
+
+>>>>>>> a1279b4d5bc854351919db2f285d33dec60d25ee
 
 ---
 
 ## Features
 
+<<<<<<< HEAD
 - **Live Calgary weather** — temperature, condition, wind speed, and timestamp
 - **Currency converter** — supports 10 currencies with live exchange rates
 - **localStorage caching** — API responses are cached for 10 minutes, so the page
@@ -27,6 +38,40 @@ and two free external APIs.
 | Icons      | Font Awesome 6              |
 | Weather    | Open-Meteo API              |
 | Currency   | open.er-api.com             |
+=======
+* **Real-time weather lookup** — retrieve current weather data for any supported location, including temperature, conditions, wind speed, and timestamp
+* **Currency converter** — supports 10 currencies with live exchange rates
+* **localStorage caching** — API responses are cached for 10 minutes to minimize API usage and improve performance
+* **Rate limiting** — prevents excessive API requests through a 3-second cooldown period
+* **Responsive design** — provides a consistent experience across desktop and mobile devices
+
+
+--
+
+## Technologies Used
+
+### Frontend
+
+* HTML5
+* CSS3
+* JavaScript (ES6+)
+
+### APIs
+
+* Open-Meteo API
+* Open ER API
+
+### Tools & Libraries
+
+* Font Awesome 6
+* Git
+* GitHub
+
+### Browser Storage
+
+* localStorage
+
+>>>>>>> a1279b4d5bc854351919db2f285d33dec60d25ee
 
 ---
 
@@ -94,6 +139,10 @@ Cached data is stored in `localStorage` under the following keys:
 
 ## Supported Currencies
 
+<<<<<<< HEAD
 CAD · USD · EUR · GBP · JPY · AUD · CHF · CNY · INR · NZD
+=======
+CAD · USD · EUR · GBP · JPY · AUD · CHF · CNY · INR · NGN
+>>>>>>> a1279b4d5bc854351919db2f285d33dec60d25ee
 
 ---
