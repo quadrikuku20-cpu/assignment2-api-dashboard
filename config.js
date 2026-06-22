@@ -1,0 +1,16 @@
+console.log("CONFIG LOADED");
+
+const CONFIG = {
+
+    CITY: "Calgary",
+
+    LATITUDE: 51.0447,
+
+    LONGITUDE: -114.0719,
+
+    WEATHER_CACHE_DURATION: 600000,
+
+    CURRENCY_CACHE_DURATION: 600000,
+
+    RATE_LIMIT_DELAY: 3000
+};
